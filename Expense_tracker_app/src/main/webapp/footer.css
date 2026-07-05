@@ -1,0 +1,13 @@
+footer {
+    width: 100%;
+    padding: 30px 0;      /* Increased vertical padding from 20px */
+    margin-top: 60px;     /* Increased margin from 40px for better separation */
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #cbd5e1;       /* Slightly lighter, more readable color */
+    text-align: center;
+    font-size: 16px;      /* Increased font size from 14px */
+    font-weight: 500;     /* Added font weight for better visibility */
+}

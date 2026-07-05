@@ -1,0 +1,461 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+background:#08111d;
+color:white;
+min-height:100vh;
+overflow-x:hidden;
+
+}
+
+/*======================
+VIDEO
+======================*/
+
+#bg-video{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+z-index:-2;
+
+}
+
+.overlay{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(5,15,30,.78);
+
+z-index:-1;
+
+}
+
+/*======================
+CONTAINER
+======================*/
+
+.container{
+
+width:90%;
+
+max-width:1400px;
+
+margin:40px auto;
+
+}
+
+/*======================
+HEADER
+======================*/
+
+.dashboard-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:25px;
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:20px;
+
+backdrop-filter:blur(20px);
+
+margin-bottom:35px;
+
+}
+
+.dashboard-header h1{
+
+font-size:34px;
+
+color:#38bdf8;
+
+}
+
+.dashboard-header p{
+
+margin-top:8px;
+
+color:#d1d5db;
+
+}
+
+.logout-btn{
+
+padding:12px 28px;
+
+background:#ef4444;
+
+border-radius:10px;
+
+color:white;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.logout-btn:hover{
+
+background:#dc2626;
+
+transform:translateY(-2px);
+
+}
+
+/*======================
+SUMMARY
+======================*/
+
+.summary-section{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:25px;
+
+margin-bottom:35px;
+
+}
+
+.summary-card{
+
+padding:30px;
+
+border-radius:20px;
+
+backdrop-filter:blur(20px);
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.12);
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+.summary-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.summary-card h3{
+
+font-size:17px;
+
+margin-bottom:15px;
+
+color:#d1d5db;
+
+}
+
+.summary-card h2{
+
+font-size:40px;
+
+}
+
+.income{
+
+border-left:6px solid #22c55e;
+
+}
+
+.expense{
+
+border-left:6px solid #ef4444;
+
+}
+
+.balance{
+
+border-left:6px solid #38bdf8;
+
+}
+
+/*======================
+CONTENT
+======================*/
+
+.content{
+
+display:grid;
+
+grid-template-columns:2fr 1fr;
+
+gap:30px;
+
+}
+
+/*======================
+TABLE
+======================*/
+
+.transaction-table{
+
+padding:30px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:20px;
+
+backdrop-filter:blur(20px);
+
+}
+
+.transaction-table h2{
+
+margin-bottom:25px;
+
+color:#38bdf8;
+
+}
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+}
+
+th{
+
+padding:16px;
+
+text-align:left;
+
+color:#94a3b8;
+
+border-bottom:1px solid rgba(255,255,255,.15);
+
+}
+
+td{
+
+padding:18px;
+
+border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+tbody tr:hover{
+
+background:rgba(255,255,255,.05);
+
+}
+
+.income-text{
+
+color:#22c55e;
+
+font-weight:600;
+
+}
+
+.expense-text{
+
+color:#ef4444;
+
+font-weight:600;
+
+}
+
+/*======================
+ACTION CARD
+======================*/
+
+.action-card{
+
+padding:35px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:20px;
+
+backdrop-filter:blur(20px);
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+}
+
+.icon{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
+
+.action-card h2{
+
+margin-bottom:15px;
+
+}
+
+.action-card p{
+
+color:#cbd5e1;
+
+margin-bottom:25px;
+
+}
+
+.action-card a{
+
+text-decoration:none;
+
+width:100%;
+
+padding:15px;
+
+background:linear-gradient(135deg,#06b6d4,#2563eb);
+
+border-radius:12px;
+
+color:white;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.action-card a:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 12px 30px rgba(37,99,235,.45);
+
+}
+
+/*======================
+RESPONSIVE
+======================*/
+
+@media(max-width:900px){
+
+.summary-section{
+
+grid-template-columns:1fr;
+
+}
+
+.content{
+
+grid-template-columns:1fr;
+
+}
+
+.dashboard-header{
+
+flex-direction:column;
+
+gap:20px;
+
+text-align:center;
+
+}
+
+}
+
+.alert-warning {
+    background: rgba(239, 68, 68, 0.2); /* Semi-transparent red */
+    border: 1px solid rgba(239, 68, 68, 0.5);
+    color: #fca5a5;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+    animation: pulse 2s infinite; /* Adds a subtle breathing effect */
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(239, 68, 68, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+
+
+.alert-danger {
+    background: rgba(220, 38, 38, 0.25);
+    border: 1px solid rgba(220, 38, 38, 0.6);
+    color: #fca5a5;
+    padding: 20px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: 700;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.dashform-btn {
+    padding: 12px 28px;
+    background: rgba(255, 255, 255, 0.1); /* Subtle transparent background */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+    margin-right: 15px; /* Adds space between this and the Logout button */
+}
+
+.dashform-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px; /* Ensures nice spacing between Dashboard and Logout buttons */
+}
